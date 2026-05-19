@@ -1,0 +1,24 @@
+{
+  "pr_number": 248,
+  "repository": "demo/api-service",
+  "status": "completed",
+  "token_usage": 82341,
+  "duration_seconds": 38,
+  "findings": [
+    {
+      "agent": "Security Scan Agent",
+      "severity": "high",
+      "title": "Potential SQL injection risk"
+    },
+    {
+      "agent": "Architecture Review Agent",
+      "severity": "medium",
+      "title": "Layering violation"
+    },
+    {
+      "agent": "Test Case Agent",
+      "severity": "low",
+      "title": "Missing boundary tests"
+    }
+  ]
+}
